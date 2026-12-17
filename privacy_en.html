@@ -12,39 +12,76 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Last Updated: December 13, 2026</p>
-<p>NUYH Creative ("Operator") operates "GOTBOY" (the "App") and processes user information as described below.</p>
+<p>Last Updated and Effective: December 17, 2026</p>
+<p>NUYH Creative ("Operator") operates "GOTBOY" (the "App") and processes user information as described below, in accordance with applicable data protection laws.</p>
 
 <h2>1. Information Collected</h2>
+<p>The following information is generated or collected automatically as you use the App.</p>
 <ul>
   <li>On-device: game settings (volume, brightness, language, vibration, notifications) and a local cache of your game data.</li>
   <li>On our server (Google Firebase, Seoul region): an anonymous user ID, progress, stars, owned and equipped items, currencies, play records, high score, and ad-viewing records.</li>
   <li>Nickname and leaderboard: your nickname, high score, and equipped costume are shown publicly on the leaderboard. Reports about nicknames are also stored.</li>
   <li>When linking an account: the email address (Apple may provide a private relay address) and account identifier from your Google/Apple account.</li>
-  <li>In-app purchases: processed through the App Store/Google Play; the Operator does not directly collect payment card information.</li>
+  <li>In-app purchases: payments are processed through the App Store/Google Play; the Operator does not directly collect payment card information. To verify purchases and prevent duplicate grants, the Operator stores a purchase transaction record (product ID, purchase identifier, amount granted, and time).</li>
   <li>Advertising: advertising identifiers (ADID/IDFA), IP address, and device information may be collected via Google AdMob.</li>
   <li>Crash and diagnostic data (Firebase Crashlytics): crash logs, device model, OS version, app version, and an installation identifier.</li>
+  <li>Device integrity check (Firebase App Check): an attestation token (Google Play Integrity, Apple App Attest) used to confirm that requests come from a genuine app on a genuine device.</li>
+  <li>Notifications: the inactivity reminder is a local notification scheduled on your device; no information is sent to our servers for it. Notification permission is optional and can be changed in your device settings.</li>
 </ul>
 
 <h2>2. Purpose of Use</h2>
-<p>Saving and restoring game progress, providing leaderboard services, preventing cheating, processing in-app purchases, serving ads, improving app stability, and sending notifications.</p>
+<p>Saving and restoring game progress, providing leaderboard services, preventing cheating, verifying and processing in-app purchases, serving ads, improving app stability, sending notifications, and handling account linking and deletion.</p>
 
-<h2>3. Retention Period</h2>
-<p>On-device information is deleted when the App is uninstalled. Server data is retained until the user deletes their account in the App or requests deletion, and is deleted without delay. Deleted data may remain in server backups for up to 7 days. However, nickname report records (only the report time is stored, and the document ID includes an anonymous user ID) are kept to prevent abuse.</p>
+<h2>3. Retention Period and Disposal</h2>
+<ul>
+  <li>On-device information is deleted when the App is uninstalled.</li>
+  <li>Server data is retained until the user deletes their account in the App or requests deletion, and is deleted without delay. Deleted data may remain in server backups for up to 7 days and is then removed automatically.</li>
+  <li>Purchase transaction records are kept for 5 years, even after account deletion, as required by consumer protection law, and then deleted (to prevent duplicate grants and to handle disputes).</li>
+  <li>Nickname report records (only the report time is stored, and the document ID includes an anonymous user ID) are kept after account deletion to prevent abuse.</li>
+  <li>Crash and diagnostic data is retained for up to 90 days.</li>
+  <li>Electronic files are deleted in a way that prevents recovery.</li>
+</ul>
 
-<h2>4. Third-Party Disclosure</h2>
-<p>The Operator does not share personal information with third parties except as required by law. Information is processed by service providers under their own policies: Google (Firebase, AdMob) and Apple/Google (payments).</p>
+<h2>4. Service Providers and International Transfers</h2>
+<p>The Operator uses the services below, and your information may be transferred to or processed in countries outside your own. Transfers take place over the network when you use the App. Server data is stored in the Firebase Seoul region, but login authentication data, crash data, and advertising data may be processed by Google abroad.</p>
+<ul>
+  <li>Google LLC (United States and other countries): Firebase (server storage, sign-in, crash analysis, device integrity check) and AdMob (advertising).<br>Data: the relevant items from Section 1 / Purpose: providing the service, crash analysis, advertising / Retention: while you use the service or until account deletion (crash data up to 90 days; advertising data per Google's policies) / Contact: policies.google.com/privacy</li>
+  <li>Apple Inc. (United States): Sign in with Apple and App Store in-app purchases.<br>Data: account identifier, email address (when using Apple sign-in), purchase verification data / Purpose: sign-in and payment processing / Retention: per Apple's policies</li>
+  <li>Google Play billing: in-app purchases are processed directly by Google.</li>
+</ul>
 
-<h2>5. Children's Privacy</h2>
-<p>This App does not knowingly collect personal information from children under the age of 14 (or applicable age under local law).</p>
+<h2>5. Third-Party Disclosure</h2>
+<p>The Operator does not share personal information with third parties except as required by law. However, your nickname, high score, and equipped costume are visible to other users on the leaderboard.</p>
 
-<h2>6. User Rights</h2>
-<p>Users can delete their account and server data in the App under Settings &gt; Delete Account (linked Google/Apple accounts are re-authenticated first, and Apple tokens are revoked), or contact us below to request access or deletion. Details: <a href="delete_en.html">Account Deletion Guide</a><br>Users can reset their advertising identifier or limit ad personalization in their device settings.</p>
+<h2>6. Children's Privacy</h2>
+<p>The App is not directed to children under 13. Users under 14 (or under the minimum age set by local law) may use the App only with the consent of a parent or legal guardian, and the App asks you to confirm this on first launch. A parent or legal guardian may request access, correction, deletion, or restriction of processing of the child's information.</p>
 
-<h2>7. Contact</h2>
-<p>Responsible person: NUYH Creative<br>Email: support-gotboy@nuyhcreative.com</p>
+<h2>7. User Rights</h2>
+<p>Users may request access, correction, deletion, or restriction of processing of their information, and may withdraw consent. Users can delete their account and server data in the App under Settings &gt; Delete Account (linked Google/Apple accounts are re-authenticated first, and Apple tokens are revoked), or contact us below; we respond within 10 days. Details: <a href="delete_en.html">Account Deletion Guide</a></p>
 
-<h2>8. Changes to This Policy</h2>
-<p>If this policy changes, we will post the changes and the effective date on this page.</p>
+<h2>8. Advertising Identifier and Opt-Out</h2>
+<ul>
+  <li>iOS: turn off tracking for the App in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+  <li>Android: delete your advertising ID or limit ad personalization in Settings &gt; Google &gt; Ads.</li>
+  <li>Notifications can be turned off in your device settings or in the App.</li>
+</ul>
+
+<h2>9. Additional Information for EEA/UK Users</h2>
+<ul>
+  <li>Controller: NUYH Creative (contact in Section 11).</li>
+  <li>Legal bases: performance of a contract (account, progress, purchases, leaderboard), legitimate interests (security, anti-cheat, app stability), consent (personalized ads, where required, via the consent message shown in the App), and legal obligation (purchase records).</li>
+  <li>Rights: access, rectification, erasure, restriction, portability, objection, and withdrawal of consent at any time. You may also lodge a complaint with your local data protection authority.</li>
+  <li>Transfers outside the EEA/UK rely on safeguards provided by the recipients, such as the EU-US Data Privacy Framework or Standard Contractual Clauses.</li>
+</ul>
+
+<h2>10. Security</h2>
+<p>We use encrypted connections (HTTPS), restrict server access with security rules, verify purchases and currency grants on the server, and minimize the data we collect.</p>
+
+<h2>11. Contact and Operator Information</h2>
+<p>Responsible person: 000<br>Email: support-gotboy@nuyhcreative.com</p>
+<p>Company: NUYH Creative<br>Representative: 000<br>Address: 000<br>Business Registration No.: 000-00-00000</p>
+
+<h2>12. Changes to This Policy</h2>
+<p>If this policy changes, we will post the changes and the effective date on this page and in the App at least 7 days in advance (30 days for changes that are significant or unfavorable to users).</p>
 </body>
 </html>
